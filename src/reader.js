@@ -33,7 +33,7 @@ export function installReader(canvas,map,data,pause,view){
   let x=273,y=310
   function clear(){
     pin.hidden=true
-    output.textContent=hint
+    output.textContent=document.querySelector('#interactive').hidden?'Select a translation below to read it':hint
   }
   function show(label,text){
     pause()

@@ -43,7 +43,7 @@ function viewer(data) {
       fragment.append(row)
     })
     code.replaceChildren(fragment)
-    if(active)code.scrollLeft=0
+    if(active){code.scrollLeft=0;code.scrollTop=code.scrollHeight}
     else code.scrollTop=0
     $('#location').textContent='Ln '+lines.length+', Col '+(lines.at(-1).length+1)
   }
@@ -90,12 +90,15 @@ async function start(){
     node.style.setProperty('--light',['#ff92b2','#8cffdd','#ff829f','#fff'][i])
     return node
   })
+  const wide=matchMedia('(min-width: 900px) and (min-aspect-ratio: 6/5)')
+  wide.addEventListener('change',()=>{clear();paint()})
   function paint(){
     const {time,total,stage}=frame(video.currentTime)
     current=time
+    if(live||wide.matches)update(time)
     if(live){
       draw(time)
-      update(time)
+
       $('#total').textContent=total.toLocaleString('en-US')
       $('#stats').style.opacity=1-ease(time,23,23.9)
       $('blockquote').style.opacity=ease(time,23.4,24.45)
@@ -112,8 +115,9 @@ async function start(){
   }
   function choose(interactive){
     live=interactive
-    clear()
+    document.querySelector("main").classList.toggle("is-live",live)
     $('#interactive').hidden=!live
+    clear()
     $('#original').hidden=live
     $('#film').setAttribute('aria-pressed',String(!live))
     $('#live').setAttribute('aria-pressed',String(live))
