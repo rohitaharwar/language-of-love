@@ -77,6 +77,8 @@ async function start(){
   const [data,settings]=await Promise.all([read('languageData.json'),read('settings.json')])
   const map=new WordMap(),view={z:1,x:0,y:0},canvas=$('canvas')
   const update=viewer(validate(data))
+  const filmWindow=$('.film-window'),filmStats=$('.film-stats'),filmQuote=$('.film-quote')
+  filmWindow.prepend($('#interactive header').cloneNode(true))
   let live=false,draw=null,raf,last=-1
   const pause=()=>video.pause()
   const clear=installReader(canvas,map,data,pause,view)
@@ -95,7 +97,12 @@ async function start(){
   function paint(){
     const {time,total,stage}=frame(video.currentTime)
     current=time
-    if(live||wide.matches)update(time)
+    update(time)
+    if(!live){
+      $('#filmTotal').textContent=total.toLocaleString('en-US')
+      filmStats.hidden=time>=23.92
+      filmQuote.hidden=time<23.36
+    }
     if(live){
       draw(time)
 
@@ -119,7 +126,7 @@ async function start(){
     document.querySelector("main").classList.toggle("is-live",live)
     $('#interactive').hidden=!live
     clear()
-    $('#original').hidden=live
+    filmWindow.hidden=live
     $('#film').setAttribute('aria-pressed',String(!live&&!full))
     $('#full').setAttribute('aria-pressed',String(full))
     $('#live').setAttribute('aria-pressed',String(live))

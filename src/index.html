@@ -8,14 +8,23 @@
 <script type="module" src="app.js"></script>
 </head>
 <body>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute">
+<defs><filter id="clarity" x="0%" y="0%" width="100%" height="100%" color-interpolation-filters="sRGB">
+<feConvolveMatrix order="3" kernelMatrix="0 -0.16 0 -0.16 1.64 -0.16 0 -0.16 0" divisor="1" preserveAlpha="true"/>
+</filter></defs></svg>
 <main>
 <div class="frame">
+<section class="window film-window">
 <div id="original" tabindex="0" role="button" aria-label="Original recording. Press to play or pause.">
 <div class="recording"><video playsinline muted preload="auto" aria-label="Pink phrases bloom into a flower with green leaves, accompanied by music.">
 <source src="original.mp4" type="video/mp4">
 <source src="original.webm" type="video/webm">
-</video></div>
+</video>
+<div class="film-stats">sentences<div><strong id="filmTotal">1,344</strong> / 22,186</div>languages<div><strong>117</strong> / 117</div></div>
+<div class="film-quote">Love has no language,<br>yet every language knows how to express it.</div>
 </div>
+</div>
+</section>
 <div id="interactive" hidden>
 <section class="window" aria-label="Flower animation">
 <header><span aria-hidden="true" class="dots">● <i>●</i> <b>●</b></span><span>Language_of_Love <em>– React · Three.js</em></span><small>localhost:5173</small></header>

@@ -93,7 +93,7 @@ nav{height:38px;padding:0 6px;font:clamp(10px,3cqw,13px) system-ui,sans-serif}
 .recording{position:absolute;inset:0;overflow:hidden;transform-origin:0 0}
 .wide{display:none}
 /* Phones keep the stacked player. Wide windows share the editor between views. */
-.desktop-title,main:not(.is-live) .editor,main:not(.is-live) h1,main:not(.is-live) #reading{display:none}
+.desktop-title{display:none}
 @media (min-width:900px) and (min-aspect-ratio:6/5){
   body{
     background:radial-gradient(ellipse at 25% 40%,#26101f 0%,transparent 49%),
@@ -110,23 +110,12 @@ nav{height:38px;padding:0 6px;font:clamp(10px,3cqw,13px) system-ui,sans-serif}
     gap:clamp(24px,4vw,68px)
   }
   .frame{min-width:0;display:grid;place-items:center;container-type:inline-size}
-  #original{
-    width:min(100%,calc((100svh - 52px)*.5625),576px);
-    box-shadow:0 28px 85px #0009,0 0 0 1px #462334;
-    border-radius:18px;background:#050309
-  }
   .compact{display:none}
   .wide{display:inline-block}
-  /* The upper window in the 576 × 1024 recording includes the entire flower.
-     Its duplicate caption and editor remain available under Full video. */
-  main:not(.full-video) #original{
-    width:min(100%,max(410px,calc((100svh - 48px)*.80769)));
-    aspect-ratio:546/676
-  }
-  main:not(.full-video) video{
-    position:absolute;width:105.49451%;height:auto;
-    left:-2.74725%;top:-6.50888%
-  }
+  .film-window{width:100%;box-shadow:0 28px 85px #0009}
+  main.full-video .film-window{width:min(100%,calc((100svh - 52px)*.5625),576px)}
+  main.full-video .film-window header,main.full-video .film-stats,main.full-video .film-quote{display:none}
+  main.full-video #original{aspect-ratio:9/16}
   #interactive{padding:0;width:100%}
   .window{border-color:#3a2534;border-radius:15px}
   #interactive .window{box-shadow:0 24px 80px #0009}
@@ -188,4 +177,37 @@ nav{height:38px;padding:0 6px;font:clamp(10px,3cqw,13px) system-ui,sans-serif}
   #code{height:clamp(135px,26svh,240px)}
   #code div{white-space:pre-wrap;overflow-wrap:anywhere;min-width:0;padding:0 8px 0 3.4em;text-indent:-3.4em}
   #code span{width:3.4em;text-indent:0}
+}
+
+/* Use only the recorded animation area (x 15, y 71, 546 × 620).
+   Browser text replaces the embedded window chrome and editor. */
+main:not(.full-video) #original{aspect-ratio:546/620;background:#050309}
+main:not(.full-video) video{
+  position:absolute;width:105.494505%;height:auto;left:-2.747253%;top:-11.451613%;
+  filter:url(#clarity) contrast(1.055)
+}
+.film-window{width:100%}
+.film-stats,.film-quote{position:absolute;pointer-events:none}
+.film-stats{
+  left:0;top:0;padding:2% 2.3%;min-width:27%;min-height:18%;
+  color:#f0bfce;font-size:max(11px,1.95cqw);background:#09040a;
+  border-radius:0 0 12px 0;box-shadow:0 0 12px 4px #09040a
+}
+.film-stats div{color:#d3b9c4;margin:.45cqw 0 1.15cqw;white-space:nowrap}
+.film-stats strong{font-variant-numeric:tabular-nums}
+.film-quote{
+  bottom:0;left:0;width:100%;height:15%;padding-top:3.2%;
+  text-align:center;font:italic 3.85cqw/1.36 Georgia,serif;
+  color:#fff5fa;background:linear-gradient(transparent,#020103 17%)
+}
+@media (max-width:899px), (max-aspect-ratio: 1199/1000){
+  .film-window{width:96%;margin:1.5% auto}
+  header{font-size:max(10px,2cqw);height:26px}
+  small{font-size:max(9px,1.6cqw)}
+  #files button{font-size:clamp(9px,2.65cqw,12px);padding:0 1.65cqw}
+  #code{font-size:calc(max(11px,2.45cqw) * var(--text-zoom,1));height:clamp(90px,15svh,165px)}
+  footer{font-size:10px;height:20px}
+  #reading{min-height:32px;font-size:12px}
+  .tools{position:sticky;bottom:0;z-index:2}
+  .film-stats{font-size:max(10px,2cqw)}
 }
