@@ -1,0 +1,470 @@
+[
+  {
+    "lang": "English",
+    "text": "I Love You"
+  },
+  {
+    "lang": "Hindi",
+    "text": "मैं तुमसे प्यार करता हूँ"
+  },
+  {
+    "lang": "Spanish",
+    "text": "Te amo"
+  },
+  {
+    "lang": "French",
+    "text": "Je t’aime"
+  },
+  {
+    "lang": "German",
+    "text": "Ich liebe dich"
+  },
+  {
+    "lang": "Italian",
+    "text": "Ti amo"
+  },
+  {
+    "lang": "Portuguese",
+    "text": "Eu te amo"
+  },
+  {
+    "lang": "Russian",
+    "text": "Я тебя люблю"
+  },
+  {
+    "lang": "Japanese",
+    "text": "愛してる"
+  },
+  {
+    "lang": "Korean",
+    "text": "사랑해"
+  },
+  {
+    "lang": "Mandarin",
+    "text": "我爱你"
+  },
+  {
+    "lang": "Arabic",
+    "text": "أحبك"
+  },
+  {
+    "lang": "Bengali",
+    "text": "আমি তোমাকে ভালোবাসি"
+  },
+  {
+    "lang": "Urdu",
+    "text": "میں تم سے محبت کرتا ہوں"
+  },
+  {
+    "lang": "Punjabi",
+    "text": "ਮੈਂ ਤੈਨੂੰ ਪਿਆਰ ਕਰਦਾ ਹਾਂ"
+  },
+  {
+    "lang": "Gujarati",
+    "text": "હું તને પ્રેમ કરું છું"
+  },
+  {
+    "lang": "Marathi",
+    "text": "मी तुझ्यावर प्रेम करतो"
+  },
+  {
+    "lang": "Tamil",
+    "text": "நான் உன்னை காதலிக்கிறேன்"
+  },
+  {
+    "lang": "Telugu",
+    "text": "నేను నిన్ను ప్రేమిస్తున్నాను"
+  },
+  {
+    "lang": "Malayalam",
+    "text": "ഞാൻ നിന്നെ സ്നേഹിക്കുന്നു"
+  },
+  {
+    "lang": "Kannada",
+    "text": "ನಾನು ನಿನ್ನನ್ನು ಪ್ರೀತಿಸುತ್ತೇನೆ"
+  },
+  {
+    "lang": "Odia",
+    "text": "ମୁଁ ତୁମକୁ ଭଲ ପାଏ"
+  },
+  {
+    "lang": "Assamese",
+    "text": "মই তোমাক ভাল পাওঁ"
+  },
+  {
+    "lang": "Nepali",
+    "text": "म तिमीलाई माया गर्छु"
+  },
+  {
+    "lang": "Sinhala",
+    "text": "මම ඔයාට ආදරෙයි"
+  },
+  {
+    "lang": "Thai",
+    "text": "ฉันรักคุณ"
+  },
+  {
+    "lang": "Vietnamese",
+    "text": "Anh yêu em"
+  },
+  {
+    "lang": "Indonesian",
+    "text": "Aku cinta kamu"
+  },
+  {
+    "lang": "Lao",
+    "text": "ຂ້ອຍຮັກເຈົ້າ"
+  },
+  {
+    "lang": "Malay",
+    "text": "Saya cinta padamu"
+  },
+  {
+    "lang": "Tagalog",
+    "text": "Mahal kita"
+  },
+  {
+    "lang": "Khmer",
+    "text": "ខ្ញុំស្រឡាញ់អ្នក"
+  },
+  {
+    "lang": "Burmese",
+    "text": "ချစ်တယ်"
+  },
+  {
+    "lang": "Mongolian",
+    "text": "Би чамд хайртай"
+  },
+  {
+    "lang": "Tibetan",
+    "text": "ང་ཁྱོད་ལ་དགའ་པོ་ཡོད།"
+  },
+  {
+    "lang": "Armenian",
+    "text": "Ես քեզ սիրում եմ"
+  },
+  {
+    "lang": "Georgian",
+    "text": "მიყვარხარ"
+  },
+  {
+    "lang": "Turkish",
+    "text": "Seni seviyorum"
+  },
+  {
+    "lang": "Persian",
+    "text": "دوستت دارم"
+  },
+  {
+    "lang": "Hebrew",
+    "text": "אני אוהב אותך"
+  },
+  {
+    "lang": "Greek",
+    "text": "Σ’ αγαπώ"
+  },
+  {
+    "lang": "Dutch",
+    "text": "Ik houd van jou"
+  },
+  {
+    "lang": "Swedish",
+    "text": "Jag älskar dig"
+  },
+  {
+    "lang": "Norwegian",
+    "text": "Jeg elsker deg"
+  },
+  {
+    "lang": "Danish",
+    "text": "Jeg elsker dig"
+  },
+  {
+    "lang": "Finnish",
+    "text": "Rakastan sinua"
+  },
+  {
+    "lang": "Icelandic",
+    "text": "Ég elska þig"
+  },
+  {
+    "lang": "Irish",
+    "text": "Tá grá agam duit"
+  },
+  {
+    "lang": "Welsh",
+    "text": "Rwy’n dy garu di"
+  },
+  {
+    "lang": "Scottish Gaelic",
+    "text": "Tha gaol agam ort"
+  },
+  {
+    "lang": "Breton",
+    "text": "Me az kar"
+  },
+  {
+    "lang": "Luxembourgish",
+    "text": "Ech hunn dech gär"
+  },
+  {
+    "lang": "Frisian",
+    "text": "Ik hâld fan dy"
+  },
+  {
+    "lang": "Yiddish",
+    "text": "איך האָב דיך ליב"
+  },
+  {
+    "lang": "Afrikaans",
+    "text": "Ek het jou lief"
+  },
+  {
+    "lang": "Romanian",
+    "text": "Te iubesc"
+  },
+  {
+    "lang": "Polish",
+    "text": "Kocham cię"
+  },
+  {
+    "lang": "Ukrainian",
+    "text": "Я тебе кохаю"
+  },
+  {
+    "lang": "Belarusian",
+    "text": "Я цябе кахаю"
+  },
+  {
+    "lang": "Bulgarian",
+    "text": "Обичам те"
+  },
+  {
+    "lang": "Czech",
+    "text": "Miluji tě"
+  },
+  {
+    "lang": "Slovak",
+    "text": "Ľúbim ťa"
+  },
+  {
+    "lang": "Slovene",
+    "text": "Ljubim te"
+  },
+  {
+    "lang": "Serbian",
+    "text": "Волим те"
+  },
+  {
+    "lang": "Bosnian",
+    "text": "Volim te"
+  },
+  {
+    "lang": "Macedonian",
+    "text": "Те сакам"
+  },
+  {
+    "lang": "Albanian",
+    "text": "Të dua"
+  },
+  {
+    "lang": "Hungarian",
+    "text": "Szeretlek"
+  },
+  {
+    "lang": "Estonian",
+    "text": "Ma armastan sind"
+  },
+  {
+    "lang": "Latvian",
+    "text": "Es tevi mīlu"
+  },
+  {
+    "lang": "Lithuanian",
+    "text": "Aš tave myliu"
+  },
+  {
+    "lang": "Catalan",
+    "text": "T’estimo"
+  },
+  {
+    "lang": "Basque",
+    "text": "Maite zaitut"
+  },
+  {
+    "lang": "Galician",
+    "text": "Quérote"
+  },
+  {
+    "lang": "Maltese",
+    "text": "Inħobbok"
+  },
+  {
+    "lang": "Latin",
+    "text": "Te amo"
+  },
+  {
+    "lang": "Esperanto",
+    "text": "Mi amas vin"
+  },
+  {
+    "lang": "Occitan",
+    "text": "T’aimi"
+  },
+  {
+    "lang": "Croatian",
+    "text": "Volim te"
+  },
+  {
+    "lang": "Swahili",
+    "text": "Nakupenda"
+  },
+  {
+    "lang": "Zulu",
+    "text": "Ngiyakuthanda"
+  },
+  {
+    "lang": "Xhosa",
+    "text": "Ndiyakuthanda"
+  },
+  {
+    "lang": "Yoruba",
+    "text": "Mo nífẹ̀ẹ́ rẹ"
+  },
+  {
+    "lang": "Igbo",
+    "text": "A hụrụ m gị n’anya"
+  },
+  {
+    "lang": "Hausa",
+    "text": "Ina son ka"
+  },
+  {
+    "lang": "Amharic",
+    "text": "እወድሃለሁ"
+  },
+  {
+    "lang": "Somali",
+    "text": "Waan ku jeclahay"
+  },
+  {
+    "lang": "Malagasy",
+    "text": "Tiako ianao"
+  },
+  {
+    "lang": "Sesotho",
+    "text": "Kea u rata"
+  },
+  {
+    "lang": "Luganda",
+    "text": "Nkwagala"
+  },
+  {
+    "lang": "Bambara",
+    "text": "N b’i fɛ"
+  },
+  {
+    "lang": "Akan",
+    "text": "Me dɔ wo"
+  },
+  {
+    "lang": "Ewe",
+    "text": "Melɔ̃ wò"
+  },
+  {
+    "lang": "Kinyarwanda",
+    "text": "Ndagukunda"
+  },
+  {
+    "lang": "Tswana",
+    "text": "Ke a go rata"
+  },
+  {
+    "lang": "Shona",
+    "text": "Ndinokuda"
+  },
+  {
+    "lang": "Chichewa",
+    "text": "Ndimakukonda"
+  },
+  {
+    "lang": "Lingala",
+    "text": "Nalingi yo"
+  },
+  {
+    "lang": "Wolof",
+    "text": "Dama la nob"
+  },
+  {
+    "lang": "Oromo",
+    "text": "Sin jaalladha"
+  },
+  {
+    "lang": "Azerbaijani",
+    "text": "Səni sevirəm"
+  },
+  {
+    "lang": "Uzbek",
+    "text": "Men seni sevaman"
+  },
+  {
+    "lang": "Kazakh",
+    "text": "Мен сені сүйемін"
+  },
+  {
+    "lang": "Kyrgyz",
+    "text": "Мен сени сүйөм"
+  },
+  {
+    "lang": "Tajik",
+    "text": "Ман туро дӯст медорам"
+  },
+  {
+    "lang": "Pashto",
+    "text": "زه تا سره مینه لرم"
+  },
+  {
+    "lang": "Javanese",
+    "text": "Aku tresna karo kowe"
+  },
+  {
+    "lang": "Sundanese",
+    "text": "Abdi bogoh ka anjeun"
+  },
+  {
+    "lang": "Cebuano",
+    "text": "Gihigugma tika"
+  },
+  {
+    "lang": "Hawaiian",
+    "text": "Aloha au iā ʻoe"
+  },
+  {
+    "lang": "Māori",
+    "text": "Kei te aroha au ki a koe"
+  },
+  {
+    "lang": "Samoan",
+    "text": "Ou te alofa ia te oe"
+  },
+  {
+    "lang": "Tongan",
+    "text": "ʻOku ou ʻofa atu"
+  },
+  {
+    "lang": "Fijian",
+    "text": "Au domoni iko"
+  },
+  {
+    "lang": "Haitian Creole",
+    "text": "Mwen renmen ou"
+  },
+  {
+    "lang": "Quechua",
+    "text": "Munakuyki"
+  },
+  {
+    "lang": "Guarani",
+    "text": "Rohayhu"
+  }
+]
