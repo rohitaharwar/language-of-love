@@ -91,7 +91,7 @@ nav{height:38px;padding:0 6px;font:clamp(10px,3cqw,13px) system-ui,sans-serif}
 @media(max-width:460px){main{width:min(100vw,max(305px,calc((100svh - 114px)*.5625)))}}
 
 /* Phones keep the stacked player. Wide windows share the editor between views. */
-.desktop-title,main:not(.is-live) :is(.editor,h1,#reading){display:none}
+.desktop-title,main:not(.is-live) :where(.editor,h1,#reading){display:none}
 @media (min-width:900px) and (min-aspect-ratio:6/5){
   body{
     background:radial-gradient(ellipse at 25% 40%,#26101f 0%,transparent 49%),
