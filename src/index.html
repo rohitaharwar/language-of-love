@@ -11,10 +11,10 @@
 <main>
 <div class="frame">
 <div id="original" tabindex="0" role="button" aria-label="Original recording. Press to play or pause.">
-<video playsinline muted preload="auto" aria-label="Pink phrases bloom into a flower with green leaves, accompanied by music.">
+<div class="recording"><video playsinline muted preload="auto" aria-label="Pink phrases bloom into a flower with green leaves, accompanied by music.">
 <source src="original.mp4" type="video/mp4">
 <source src="original.webm" type="video/webm">
-</video>
+</video></div>
 </div>
 <div id="interactive" hidden>
 <section class="window" aria-label="Flower animation">
@@ -53,7 +53,8 @@
 </nav>
 <div class="bar">
 <div role="group" aria-label="Choose view" id="modes">
-<button id="film" aria-pressed="true">Original</button>
+<button id="film" aria-pressed="true"><span class="compact">Original</span><span class="wide">Flower</span></button>
+<button id="full" class="wide" aria-pressed="false">Full video</button>
 <button id="live" aria-pressed="false">Interactive</button>
 </div>
 <div class="zoom" role="group" aria-label="Zoom controls">

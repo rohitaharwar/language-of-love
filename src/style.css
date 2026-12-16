@@ -90,6 +90,8 @@ nav{height:38px;padding:0 6px;font:clamp(10px,3cqw,13px) system-ui,sans-serif}
 #message{font:14px system-ui,sans-serif;bottom:48%;padding:8px}
 @media(max-width:460px){main{width:min(100vw,max(305px,calc((100svh - 114px)*.5625)))}}
 
+.recording{position:absolute;inset:0;overflow:hidden;transform-origin:0 0}
+.wide{display:none}
 /* Phones keep the stacked player. Wide windows share the editor between views. */
 .desktop-title,main:not(.is-live) .editor,main:not(.is-live) h1,main:not(.is-live) #reading{display:none}
 @media (min-width:900px) and (min-aspect-ratio:6/5){
@@ -98,12 +100,13 @@ nav{height:38px;padding:0 6px;font:clamp(10px,3cqw,13px) system-ui,sans-serif}
       radial-gradient(ellipse at 83% 85%,#160e1d,transparent 60%),#060409;
   }
   main{
-    --stage:min(44vw,calc((100svh - 88px)*.88),720px);
+    --stage:min(53vw,max(420px,calc((100svh - 84px)*.88)),760px);
+    --panel:min(max(36vw,348px),clamp(356px,calc(var(--stage)*.71),490px));
     container-type:normal;
     width:min(94vw,1280px);
     margin:20px auto;
     display:grid;align-items:center;justify-content:center;
-    grid-template-columns:minmax(0,var(--stage)) minmax(0,min(44vw,550px));
+    grid-template-columns:minmax(0,var(--stage)) minmax(0,var(--panel));
     gap:clamp(24px,4vw,68px)
   }
   .frame{min-width:0;display:grid;place-items:center;container-type:inline-size}
@@ -111,6 +114,18 @@ nav{height:38px;padding:0 6px;font:clamp(10px,3cqw,13px) system-ui,sans-serif}
     width:min(100%,calc((100svh - 52px)*.5625),576px);
     box-shadow:0 28px 85px #0009,0 0 0 1px #462334;
     border-radius:18px;background:#050309
+  }
+  .compact{display:none}
+  .wide{display:inline-block}
+  /* The upper window in the 576 × 1024 recording includes the entire flower.
+     Its duplicate caption and editor remain available under Full video. */
+  main:not(.full-video) #original{
+    width:min(100%,max(410px,calc((100svh - 48px)*.80769)));
+    aspect-ratio:546/676
+  }
+  main:not(.full-video) video{
+    position:absolute;width:105.49451%;height:auto;
+    left:-2.74725%;top:-6.50888%
   }
   #interactive{padding:0;width:100%}
   .window{border-color:#3a2534;border-radius:15px}
@@ -159,6 +174,18 @@ nav{height:38px;padding:0 6px;font:clamp(10px,3cqw,13px) system-ui,sans-serif}
   .side{gap:9px}
   .display-title{font-size:8.8cqw;margin-top:3px}
   #code{height:23svh}
-  main{margin:10px auto;--stage:min(44vw,max(320px,calc((100svh - 70px)*.88)))}
+  main{margin:10px auto;--stage:min(53vw,max(420px,calc((100svh - 70px)*.88)))}
   .tools nav{height:38px}
+}
+
+@media (min-width:900px) and (min-aspect-ratio:6/5){
+  .bar button{padding:0 1.5cqw;font-size:clamp(12px,3.3cqw,14px);white-space:nowrap}
+  .zoom button{padding:0;width:9cqw;font-size:20px}
+  .zoom #reset{width:13cqw}
+  .tools nav{font-size:clamp(11px,3.1cqw,14px)}
+  #files button{font-size:clamp(10px,2.65cqw,13px);padding:0 1.6cqw}
+  .eyebrow{letter-spacing:.1em;font-size:clamp(10px,2.7cqw,12px);gap:8px}
+  #code{height:clamp(135px,26svh,240px)}
+  #code div{white-space:pre-wrap;overflow-wrap:anywhere;min-width:0;padding:0 8px 0 3.4em;text-indent:-3.4em}
+  #code span{width:3.4em;text-indent:0}
 }

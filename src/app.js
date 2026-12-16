@@ -82,7 +82,7 @@ async function start(){
   const clear=installReader(canvas,map,data,pause,view)
   function transform(){
     const effect='translate('+view.x/5.46+'%,'+view.y/6.2+'%) scale('+view.z+')'
-    canvas.style.transform=video.style.transform=effect
+    canvas.style.transform=$('.recording').style.transform=effect
   }
   installZoom([canvas,$('#original')],view,pause,transform)
   const markers=stages.map(([label,t],i)=>{
@@ -91,7 +91,7 @@ async function start(){
     return node
   })
   const wide=matchMedia('(min-width: 900px) and (min-aspect-ratio: 6/5)')
-  wide.addEventListener('change',()=>{clear();paint()})
+  wide.addEventListener('change',()=>choose(live))
   function paint(){
     const {time,total,stage}=frame(video.currentTime)
     current=time
@@ -113,18 +113,21 @@ async function start(){
       m.setAttribute('aria-current',i===stage?'step':'false')
     })
   }
-  function choose(interactive){
+  function choose(interactive,full=false){
+    $('main').classList.toggle('full-video',full)
     live=interactive
     document.querySelector("main").classList.toggle("is-live",live)
     $('#interactive').hidden=!live
     clear()
     $('#original').hidden=live
-    $('#film').setAttribute('aria-pressed',String(!live))
+    $('#film').setAttribute('aria-pressed',String(!live&&!full))
+    $('#full').setAttribute('aria-pressed',String(full))
     $('#live').setAttribute('aria-pressed',String(live))
     if(live&&!draw)draw=scene(canvas,data,settings.ratio,map)
     paint()
   }
   $('#film').onclick=()=>choose(false)
+  $('#full').onclick=()=>choose(false,true)
   $('#live').onclick=()=>choose(true)
   function status(){
     const replay=video.ended||video.currentTime>=duration
