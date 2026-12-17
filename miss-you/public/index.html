@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>I miss you Choti si Madam</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<audio preload="none" src="music.mp3"></audio>
+<main class="is-live">
+<div class="frame">
+<div id="interactive">
+<section class="window" aria-label="Flower animation">
+<header><span aria-hidden="true" class="dots">● <i>●</i> <b>●</b></span><span>Choti_si_Madam</span><small>one rose for you</small></header>
+<div class="scene">
+<canvas role="button" tabindex="0" aria-describedby="instructions" aria-label="The words I miss you Choti si Madam spiral into a flower. Select a word."></canvas>
+<span id="pin" aria-hidden="true" hidden></span>
+<span id="instructions" class="sr">Tap a phrase or move the selection with arrow keys. Hold Shift for fine movement. Enter reads the word. Play resumes the animation.</span>
+<div id="stats">messages<div><strong id="total">1,344</strong> / 22,186</div></div>
+<blockquote>I miss you Choti si Madam</blockquote>
+
+</div>
+
+</section>
+</div>
+</div>
+<div id="message" role="status">Loading…</div>
+<div class="side">
+<div class="desktop-title">
+<div class="eyebrow"><svg aria-hidden="true" viewBox="-18 -18 36 36" width="29" height="29" fill="none" stroke="currentColor"><ellipse id="petal" cy="-7" rx="4" ry="9"/><use href="#petal" transform="rotate(45)"/><use href="#petal" transform="rotate(90)"/><use href="#petal" transform="rotate(135)"/><use href="#petal" transform="rotate(180)"/><use href="#petal" transform="rotate(225)"/><use href="#petal" transform="rotate(270)"/><use href="#petal" transform="rotate(315)"/></svg>22,186 messages <span>·</span> One rose</div>
+<div class="display-title">I miss you <br><i>Choti si Madam</i></div>
+</div>
+<output id="reading" aria-live="polite" aria-atomic="true"></output>
+<h1>I miss you <i>Choti si Madam</i></h1>
+<section class="window editor" aria-label="Source viewer">
+<div id="files" role="group" aria-label="Choose a file"></div>
+<div id="code" tabindex="0" aria-label="Read-only file contents" role="region"></div>
+<footer><b>● live</b> <span id="format">JSON</span> <i>UTF-8</i> <span id="location"></span></footer>
+</section>
+<div class="tools"><nav aria-label="Animation controls">
+<input type="range" min="0" max="25" step="0.1" value="0" aria-label="Playback position in seconds">
+<div id="stages"></div>
+<button id="play" aria-label="Play" title="Play">▶︎</button>
+<button id="sound" aria-label="Music" aria-pressed="false" title="Toggle music">♫</button>
+<time>00:00</time>
+</nav>
+<div class="bar">
+<button id="bloom">View rose</button>
+<div class="zoom" role="group" aria-label="Zoom controls">
+<button id="minus" aria-label="Zoom out">−</button>
+<button id="reset" aria-label="Reset zoom" title="Reset zoom">100%</button>
+<button id="plus" aria-label="Zoom in">+</button>
+</div>
+</div>
+<span id="zoomTip" class="sr"></span>
+</div>
+</div>
+<noscript>Enable JavaScript to animate the flower.</noscript>
+</main>
+</body></html>
